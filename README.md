@@ -2,7 +2,7 @@
 
 **Keyang Feng · Research preprint · v1.0.0 · 8 December 2026**
 
-[Paper (PDF)](https://github.com/Kyf-eng/cylinder-rigidity-q9-q25/releases/download/v1.0.0/cylinder-rigidity-q9-q25.pdf) · [LaTeX, Lean and verification package](https://github.com/Kyf-eng/cylinder-rigidity-q9-q25/releases/download/v1.0.0/cylinder-rigidity-v1.0.0-source-and-verification.zip) · [Release and SHA-256 checksums](https://github.com/Kyf-eng/cylinder-rigidity-q9-q25/releases/tag/v1.0.0)
+[Paper (PDF)](cylinder-rigidity-q9-q25.pdf) · [LaTeX, Lean and verification package](cylinder-rigidity-v1.0.0-source-and-verification.zip) · [SHA-256 checksums](SHA256SUMS.txt)
 
 The manuscript proves the fixed-order cases **q = 9 and q = 25**, for all projective dimensions n ≥ 3, of Adriaensen’s cylinder conjecture for dual point–line codes. It does **not** settle the conjecture for arbitrary finite fields.
 

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you refer to this preprint or its reproducibility package, please cite it as below."
+title: "Cylinder rigidity for minimum words in dual projective codes at orders nine and twenty-five"
+authors:
+  - family-names: Feng
+    given-names: Keyang
+version: 1.0.0
+date-released: 2026-12-08
+url: "https://github.com/Kyf-eng/cylinder-rigidity-q9-q25"
+repository-code: "https://github.com/Kyf-eng/cylinder-rigidity-q9-q25"

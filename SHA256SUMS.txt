@@ -1,0 +1,2 @@
+3dd73cec61280cd0cfdadbb75631dcfb732d868d02566cff21b88dfd82f0de9f  cylinder-rigidity-q9-q25.pdf
+756bdd90515457ffe3dc0fc0a718920e50a299813a641864286a377a27e844cf  cylinder-rigidity-v1.0.0-source-and-verification.zip
